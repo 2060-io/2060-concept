@@ -1,0 +1,70 @@
+https://godiddy.com/
+
+
+Day 1
+TNO – “eassi” an SSI Gateway: Peter Langenkamp
+URL: https://eassi.ssi-lab.nl/ This service facilitates the adoption of SSI by providing an easy to use API, that allows credential issuing and/or verifying organization to integrate multiple SSI wallets—that may be based on different underlying technologies—with a single interface, taking inspiration from the payment service provider model for online payments.
+ 
+Day 2
+TNO – Credential Catalog: Peter Langenkamp
+URL: N/A A catalog of offered SSI credentials types, helping verifiers find what accredited data exists so they can use it in their business processes. This encompasses not only technical information on attributes and protocols, but importantly also business-level information for decision makers, like assurances.
+
+
+
+
+Interested?
+Please send an email to peter.langenkamp@tno.nl or put your question + contact details down below:
+
+
+
+Ping Identity - Ping Identity and Personal Identity: David Waite
+URL: https://www.pingidentity.com/en/solutions/personal-identity.html
+Learn more about the vision for where Personal Identity fits into a more traditional IAM product line, and the standards focus for collaboration into the broader decentralized identity ecosystem.
+
+Feel free to watch the video at https://youtu.be/XSS8RZy5qKw , then return with Q&A
+
+
+
+Trinsic - Trust Registries (Completing the Trust Triangle): Tomislav Markovski
+URL: https://trinsic.id/
+Trinsic allows verifiers to trust not just the verifiable credential, but the issuer. In a permissionless blockchain environment where anyone can issue anything, trust ecosystem providers can close the trust gap through trust registries, domain proofs, and governance-as-code.
+
+
+
+
+
+
+
+
+NEON ID: Your Personality Identity. Your Privacy. Your Profit.
+Demo By: Gillian Delaunay 
+
+NEON is a new Internet experience built intentionally for the Identity Ownership Economy. Your NEON ID is home for your online identity where you own and customize an avatar with your personality identity, regain your Internet privacy, and profit directly from advertisers trying to reach you.
+#WhatColorIsYourVibe
+
+Demo Agenda:
+
+We will start the demo with a quick introduction of NEON ID by Founder and CEO, Gillian Delaunay, with a review of how it works using visuals via this short presentation deck (visuals will be screenshared during demo):
+
+How it Works Deck Link: https://docsend.com/view/tp95vbnrw5t5rqg7
+
+Followed by a QandA or Feedback moment, with some time left over for you to watch our 3 minute video:
+
+3-Min Video Link: https://www.youtube.com/watch?v=PcxjnoGuXB8
+ 
+You can always check us out at our website URL:
+
+(But FYI- This current Beta Site is currently under complete renovation as we are launching into Full Product with full redesign for Q2 2022!): https://www.neonid.com/
+
+
+
+
+VC Schema Generator & Manager: Kamal Laungani 
+URL: https://ui.schema.affinidi.com. 
+Creating new VC schemas are hard, usually takes a long time, and non-technical people can't do it. Affinidi's Schema Manager gives you the ability to create, host, and manage new VC schemas within 2 mins, they're ready to use in your applications right away.
+
+
+
+Dock.io - Anonymous credentials library: Lovesh Harchandani
+URL: https://github.com/docknetwork/crypto
+Demonstration of DID operations such as resolving, creating, updating, deactivating, and more, in a DID-method independent way. The library is written in Rust and we show its usage in JS through WASM bindings. We will show its usage with bilinear map accumulator and composite proofs.

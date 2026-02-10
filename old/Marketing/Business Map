@@ -1,0 +1,88 @@
+Web3
+
+We need:
+- a map of web 3.0 projects for all industries
+- a map of the existing SSI/VC projects, how do they interact with other web3 projects
+
+1. Web 3.0 Overview
+
+1.1 Networks / Technologies (Specificity? Usage?)
+- Ethereum
+- Bitcoin
+- XRP
+- EOS
+- Solana
+- Polygon
+- Tezos
+- Theta
+- Flow
+- Hyperledger Fabric
+- Hyperledger ...
+- Sovrin
+...
+...
+
+1.2 DeFi 
+Networks? Protocols? General public usages?
+How end user or organization control his assets / access?
+- MakerDAO (protocol that issues the stablecoin Dai)
+- Uniswap (one of the largest decentralized exchanges)
+- Compound Finance (Protocol)
+- Balancer (asset manager and a decentralized exchange)
+- Synthetix (protocol for minting and trading synthetic assets on Ethereum)
+- Curve Finance (decentralized exchange focusing on stablecoins)
+- Yearn.finance (lending aggregator ie yield bouncer)
+- Yam Finance (reward users with YAM in exchange for  deposits of crypto into liquidity pools)
+
+1.3 Storage
+How end user or organization control his assets / access?
+
+- Filecoin
+- [Solid]:(https://solidproject.org/)
+- Peergos
+- Storj
+
+1.4 Metaverse
+How end user or organization control his assets / access?
+- decentraland
+
+1.5 GameFi
+How end user or organization control his assets / access?
+- 
+
+1.6 NFTs
+How end user or organization control his assets / access?
+- Networks? Protocols? General public usages?
+-
+
+1.7 Medical
+-
+
+1.8 Other industries?
+
+2.0 SSI
+2.1. Solution Providers
+Different types of SSI projects? List SSI solution providers, and for each:
+- what do they offer? B2B or B2C? Is the solution decentralized?
+- do they use a token? If yes, for what?
+- in which country they are located,
+- are they using standard protocols or proprietary protocols?
+
+- trinsic.id
+- lissi.id
+- indicio.tech
+- cheqd.io
+- https://northernblock.io/ssi-digital-wallet/
+
+
+2.2. Industries web 3.0 using SSI
+- Projects that are using SSI? (Group by industry, B2B/B2C)
+- Wallets services for storing verifiable credentials? How user can recover his wallet if he loses his phone?
+
+- rif - RSK Infrastructure Framework (rifos.org/rlogin)
+
+2.3. Projects web 3.0 not yet using SSI and that would get benefits in using them
+-
+-
+
+
